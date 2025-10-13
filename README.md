@@ -11,4 +11,3 @@ I like AI, math and a little bit of gaming
 - [rasterizer](https://github.com/edybostina/rasterizer) — software 3D renderer  
 - [mini-gpt](https://github.com/edybostina/mini-gpt) — lightweight GPT-like model from scratch
 
-📫 Find me on [LinkedIn](https://www.linkedin.com/in/edybostina)
