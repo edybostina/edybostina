@@ -1,29 +1,14 @@
-### 👋 Hey there, I'm Eddie!
+### Hi, I’m **Edy** 👋  
+**Computer Science** student at **UPB (Politehnica Bucharest)** <br>
+I like AI, math and a little bit of gaming
 
- - I'm a **Computer Science** student at **UPB (Politehnica Bucharest)**
- - I like AI, mathematics and a little bit of gaming
+#### 🧰 Tech stack  
+`.c` · `.cpp` · `.cs` · `.py` · `.m` · `.java` · `.js` · `.sh` · `.css`
 
----
+#### 🔧 Select projects  
+- [matrix-lib-cpp](https://github.com/edybostina/matrix-lib-cpp) — matrix & linear algebra in modern C++  
+- [aegis](https://github.com/edybostina/aegis) — cli for file encryption
+- [rasterizer](https://github.com/edybostina/rasterizer) — software 3D renderer  
+- [mini-gpt](https://github.com/edybostina/mini-gpt) — lightweight GPT-like model from scratch
 
-### 🚧 Work in Progress
-
-- I'm making a **Matrix Library** repo — easy to use and open to everyone!
-- I might add more linear algebra tools later :P
-- If you need a straightforward matrix library or want to learn, take a look!
-- I'm also building my personal website with React and GitHub Pages. [Check it out!](https://edybostina.github.io/portofolio/#/)
-
----
-
-### ⚡ Fun Facts
-
-- I break stuff just to fix it better  
-- IDE dark themes > light themes. Don't @ me  
-- I may or may not have 23 unfinished side projects...
-
----
-
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/edy.bostina.3) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/edybostina) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/edybostina) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:egbostina@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Octave](https://img.shields.io/badge/OCTAVE-darkblue?style=for-the-badge&logo=octave&logoColor=fcd683) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
+📫 Find me on [LinkedIn](https://www.linkedin.com/in/edybostina)
