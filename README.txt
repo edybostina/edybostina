@@ -1,21 +1,26 @@
-> whoami
-  Eduard Bostina -- CS @ Politehnica Bucharest
+Eduard Bostina
+Linux kernel contributor · GSoC '26 @ The Linux Foundation
 
-> uname
-  likes: low-level systems, math, gaming
+I write C for things close to the metal — the Linux kernel, my own OS
+kernel, embedded firmware, and low-level tooling.
 
-> cat current_project.txt
-  perspicua -- a UNIX-like kernel for the Raspberry Pi 4
-  github.com/perspicua/perspicua
+Now
+  Google Summer of Code '26 contributor with The Linux Foundation.
+  Converting Linux kernel devicetree bindings from legacy .txt to
+  validated YAML schemas, updating the .dts sources that depend on
+  them, and reviewing driver code to keep each binding correct.
+  Patches: https://lore.kernel.org/all/?q=egbostina@gmail.com
 
-> ls projects/
-  matrix-lib-cpp/   rasterizer/   aegis/   mini-gpt/
+Building
+  perspicua — a 64-bit UNIX-like kernel from scratch for the Raspberry
+  Pi 4 (AArch64). SMP, virtual memory, framebuffer console, own libc.
+  https://github.com/perspicua/perspicua
 
-> ls skills/
-  .c   .cpp   .py   .java   .js   .sh
+Also
+  aegis · rasterizer · matrix-lib · mini-gpt
 
-> cat links.txt
-  portfolio  >> edybostina.github.io/portfolio
-  linkedin   >> linkedin.com/in/edybostina
+Links
+  portfolio   edybostina.github.io/portfolio
+  linkedin    linkedin.com/in/edybostina
 
-> _
+CS @ Politehnica Bucharest (UPB ACS)

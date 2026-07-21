@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" font-family="'SFMono-Regular', ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace">
+  <defs>
+    <style>
+      .ts   { fill: #6e7681; }
+      .txt  { fill: #c9d1d9; }
+      .key  { fill: #58a6ff; }
+      .name { fill: #e6edf3; font-weight: 700; }
+      .ok   { fill: #3fb950; }
+      .link { fill: #d2a8ff; }
+      text  { font-size: 15px; }
+    </style>
+  </defs>
+
+  <!-- window -->
+  <rect x="1" y="1" width="818" height="428" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <!-- title bar -->
+  <rect x="1" y="1" width="818" height="40" rx="10" fill="#161b22"/>
+  <rect x="1" y="30" width="818" height="11" fill="#161b22"/>
+  <line x1="1" y1="41" x2="819" y2="41" stroke="#30363d" stroke-width="1"/>
+  <circle cx="26" cy="21" r="6" fill="#ff5f56"/>
+  <circle cx="48" cy="21" r="6" fill="#ffbd2e"/>
+  <circle cx="70" cy="21" r="6" fill="#27c93f"/>
+  <text x="410" y="26" text-anchor="middle" class="ts">eddie@edybostina: ~/kernel — dmesg</text>
+
+  <!-- boot log -->
+  <text x="28" y="82"><tspan class="ts">[    0.000000]</tspan><tspan class="txt" dx="8">booting edybostina (aarch64) ...</tspan></text>
+  <text x="28" y="112"><tspan class="ts">[    0.000000]</tspan><tspan class="txt" dx="8">cpu0: </tspan><tspan class="name">Eduard Bostina</tspan><tspan class="txt"> — Linux kernel contributor</tspan></text>
+  <text x="28" y="142"><tspan class="ts">[    0.000131]</tspan><tspan class="key" dx="8">gsoc:</tspan><tspan class="txt"> '26 @ The Linux Foundation</tspan></text>
+  <text x="792" y="142" text-anchor="end" class="ok">[  OK  ]</text>
+  <text x="28" y="172"><tspan class="ts">[    0.000274]</tspan><tspan class="key" dx="8">devicetree:</tspan><tspan class="txt"> converting bindings .txt → yaml</tspan></text>
+  <text x="792" y="172" text-anchor="end" class="ok">[  OK  ]</text>
+  <text x="28" y="202"><tspan class="ts">[    0.000389]</tspan><tspan class="key" dx="8">perspicua:</tspan><tspan class="txt"> unix-like kernel · rpi4 · SMP</tspan></text>
+  <text x="792" y="202" text-anchor="end" class="ok">[  OK  ]</text>
+  <text x="28" y="232"><tspan class="ts">[    0.000501]</tspan><tspan class="key" dx="8">lang:</tspan><tspan class="txt"> registered  C · C++ · asm · python</tspan></text>
+  <text x="28" y="262"><tspan class="ts">[    0.000642]</tspan><tspan class="key" dx="8">edu:</tspan><tspan class="txt"> cs @ politehnica bucharest (upb acs)</tspan></text>
+  <text x="28" y="292"><tspan class="ts">[    0.000798]</tspan><tspan class="key" dx="8">net:</tspan><tspan class="link"> portfolio · linkedin · lore.kernel.org</tspan><tspan class="txt"> up</tspan></text>
+  <text x="28" y="322"><tspan class="ts">[    0.000900]</tspan><tspan class="txt" dx="8">edybostina: system ready</tspan></text>
+
+  <!-- prompt -->
+  <text x="28" y="372"><tspan class="ok">login:</tspan><tspan class="txt"> </tspan></text>
+  <rect x="92" y="359" width="10" height="18" fill="#3fb950">
+    <animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
