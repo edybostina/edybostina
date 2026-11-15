@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://edybostina.github.io/portfolio">
-    <img src="./banner.png" alt="Eduard Bostina, sent over a UART: each letter under its own start bit, eight data bits and stop bit" width="820">
+    <img src="./banner.png" alt="Eduard Bostina. C and C++, kernel, embedded, math. A drawing of a circuit board with four cores running perspicua, and its shell prompt." width="820">
   </a>
 </div>
 
